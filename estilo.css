@@ -1,0 +1,253 @@
+/* =========================
+   CONFIGURACIÓN GENERAL
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;
+    background: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* =========================
+   ENCABEZADO
+========================= */
+header {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 1.1rem;
+}
+
+/* =========================
+   MENÚ DE NAVEGACIÓN
+========================= */
+nav {
+    background: #0f172a;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    display: block;
+    transition: background 0.3s;
+}
+
+nav ul li a:hover {
+    background: #1e40af;
+}
+
+/* =========================
+   CONTENEDOR PRINCIPAL
+========================= */
+#contenedor-estilizado {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* =========================
+   BIENVENIDA
+========================= */
+h2{text-align: center;}
+#bienvenida {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: justify;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.btn-accion {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #2563eb;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.btn-accion:hover {
+    background: #1d4ed8;
+    transform: scale(1.05);
+}
+
+/* =========================
+   SECCIÓN DE TEMAS
+========================= */
+.item-lista {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.item-lista h3 {
+    margin-bottom: 10px;
+    color: #1e3a8a;
+}
+
+/* =========================
+   VIDEOS RESPONSIVE
+========================= */
+.video-container {
+    position: relative;
+    width: 60%;
+    max-width: 400px;
+    margin: 20px auto;
+    padding-top: 20%;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* =========================
+   BOTONES DE NAVEGACIÓN
+========================= */
+.btn-link,
+.btn-volver {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #0ea5e9;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    transition: background 0.3s;
+}
+
+.btn-link:hover,
+.btn-volver:hover {
+    background: #0284c7;
+}
+
+/* =========================
+   TABLA
+========================= */
+#tabla-datos {
+    margin-top: 40px;
+}
+
+.tabla-moderna {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.tabla-moderna th,
+.tabla-moderna td {
+    padding: 12px;
+    text-align: center;
+}
+
+.tabla-moderna thead {
+    background: #1e40af;
+    color: white;
+}
+
+.tabla-moderna tbody tr:nth-child(even) {
+    background: #f1f5f9;
+}
+
+/* =========================
+   ENLACES EXTERNOS
+========================= */
+#enlaces-utiles {
+    background: white;
+    padding: 25px;
+    margin-top: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.lista-links {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.lista-links li {
+    margin-bottom: 10px;
+}
+
+.lista-links a {
+    color: #2563eb;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.lista-links a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   PIE DE PÁGINA
+========================= */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #0f172a;
+    color: white;
+    margin-top: 40px;
+}
+
+/* =========================
+   RESPONSIVE (CELULARES)
+========================= */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .btn-accion,
+    .btn-link,
+    .btn-volver {
+        width: 100%;
+        text-align: center;
+    }
+}
